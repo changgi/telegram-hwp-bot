@@ -78,6 +78,8 @@ h1 .grad{background:linear-gradient(100deg,var(--accent) 4%,var(--accent2) 94%);
   -webkit-background-clip:text;background-clip:text;color:transparent}
 h1 em{font-style:normal;color:var(--muted);font-weight:700}
 .lede{font-size:clamp(17px,1.5vw,19.5px);color:#ccd4e0;max-width:60ch;margin:20px 0 0;line-height:1.72}
+.lede b,.lede strong{color:var(--fg);font-weight:700}
+.lede code{font-family:var(--mono);font-size:.9em;color:#e2e8f2;background:rgba(255,255,255,.07);padding:1px 6px;border-radius:6px}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin:32px 0 0}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:0 22px;
   border-radius:12px;font-weight:650;font-size:15px;letter-spacing:-.01em;border:1px solid var(--line2);background:var(--card);
@@ -219,7 +221,7 @@ footer{margin:96px 0 0;border-top:1px solid var(--line);
   <section class="hero">
     <span class="eyebrow reveal"><i></i>Claude 웹세션 아카이브 · 업무 자동화 · 2026-12-06</span>
     <h1 class="reveal d1">회의는 텔레그램에서,<br><span class="grad">공문 초안은 HWPX로</span>.</h1>
-    <p class="lede reveal d2">텔레그램에서 회의를 하고 끝나면 공문서 초안을 받는 흐름을 위한 봇입니다. &lt;b&gt;/collect&lt;/b&gt;로 모으고 &lt;b&gt;/stop&lt;/b&gt;으로 마치면 발신자·시간·날짜 그룹이 정리된 HWPX 파일이 채팅으로 돌아옵니다. 사진·문서·음성은 &lt;code&gt;[사진]&lt;/code&gt;, &lt;code&gt;[문서: 파일명]&lt;/code&gt;으로 자리를 지킵니다.</p>
+    <p class="lede reveal d2">텔레그램에서 회의를 하고 끝나면 공문서 초안을 받는 흐름을 위한 봇입니다. <b>/collect</b>로 모으고 <b>/stop</b>으로 마치면 발신자·시간·날짜 그룹이 정리된 HWPX 파일이 채팅으로 돌아옵니다. 사진·문서·음성은 <code>[사진]</code>, <code>[문서: 파일명]</code>으로 자리를 지킵니다.</p>
     <div class="actions reveal d3"><a class="btn primary" href="https://github.com/changgi/telegram-hwp-bot">GitHub 저장소<span class="ar">↗</span></a><a class="btn " href="#start">명령어 보기<span class="ar">↗</span></a></div>
     <div class="stats reveal d4"><div class="stat"><b>7</b><span>봇 명령</span></div><div class="stat"><b>HWPX</b><span>한글 문서 출력</span></div><div class="stat"><b>≥2.5</b><span>python-hwpx</span></div><div class="stat"><b>127</b><span>줄 생성기</span></div></div>
   </section>
